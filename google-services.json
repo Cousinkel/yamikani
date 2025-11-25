@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079423366536",
+    "project_id": "yami-5669b",
+    "storage_bucket": "yami-5669b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079423366536:android:c95eaf2438fb008122763d",
+        "android_client_info": {
+          "package_name": "com.example.yamikani_chanza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArxQR3etdYFJMHVPLS8HdOW_k4KtszCwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
